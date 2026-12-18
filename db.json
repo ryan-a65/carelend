@@ -1,0 +1,289 @@
+{
+  "equipment": [
+    {
+      "id": "1",
+      "title": "Karma Ergo Lite Folding Wheelchair",
+      "brand": "Karma Medical",
+      "year": 2024,
+      "price": 1500,
+      "dailyRate": 50,
+      "category": "Mobility",
+      "powerType": "Manual",
+      "sanitization": "UV + Hospital-Grade Sanitized",
+      "weightCapacity": "100 kg",
+      "condition": "Like New",
+      "color": "Ocean Blue",
+      "colorHex": "#0ea5e9",
+      "hubLocation": "Andheri West Hub, Mumbai",
+      "warranty": "Checked & Certified",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_folding_lightweight_wheelchair.jpg?width=900",
+      "description": "Lightweight 8.5 kg aircraft-grade aluminum folding wheelchair with S-Ergo seating system to prevent pressure sores. Ideal for post-surgery recovery and elderly mobility.",
+      "reviews": [
+        {
+          "reviewerName": "Dr. Meera Nair",
+          "rating": 5,
+          "comment": "Very easy to fold into a hatchback boot and comfortable for 3-week knee recovery."
+        },
+        {
+          "reviewerName": "Rakesh Verma",
+          "rating": 5,
+          "comment": "Arrived spotless and sanitized. The refundable deposit was returned the same day."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Philips EverFlo 5L Oxygen Concentrator",
+      "brand": "Philips Respironics",
+      "year": 2024,
+      "price": 4500,
+      "dailyRate": 150,
+      "category": "Respiratory",
+      "powerType": "Electric",
+      "sanitization": "HEPA Filter Replaced & Sanitized",
+      "weightCapacity": "5 LPM Continuous",
+      "condition": "Clinic Certified",
+      "color": "Medical White",
+      "colorHex": "#f1f5f9",
+      "hubLocation": "Indiranagar Hub, Bengaluru",
+      "warranty": "O2 Purity Verified (93%+)",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Home_oxygen_concentrator.jpg?width=900",
+      "description": "Quiet 45 dBA continuous-flow 5-liter oxygen concentrator with oxygen purity indicator, humidifier bottle attachment, and fresh nasal cannula kit.",
+      "reviews": [
+        {
+          "reviewerName": "Sunita Kulkarni",
+          "rating": 5,
+          "comment": "Saved us ₹45,000 during my father's 4-week recovery at home. Very quiet at night."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Paramount 3-Function Semi-Fowler Hospital Bed",
+      "brand": "Paramount Bed",
+      "year": 2023,
+      "price": 5000,
+      "dailyRate": 120,
+      "category": "Recovery Beds",
+      "powerType": "Manual",
+      "sanitization": "Steam & Antiseptic Treated",
+      "weightCapacity": "180 kg",
+      "condition": "Excellent",
+      "color": "Ivory & Steel",
+      "colorHex": "#e2e8f0",
+      "hubLocation": "Koramangala Hub, Bengaluru",
+      "warranty": "Includes Air Mattress",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital_bed.jpg?width=900",
+      "description": "Adjustable backrest, knee-rest, and height crank system with collapsible safety side rails, IV pole, and waterproof anti-bedsore mattress.",
+      "reviews": [
+        {
+          "reviewerName": "Anand Joshi",
+          "rating": 5,
+          "comment": "Technician assembled it in 20 minutes at home. Huge relief for post-hip surgery care."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Ostrich Mobility Electric Wheelchair",
+      "brand": "Ostrich Mobility",
+      "year": 2024,
+      "price": 6000,
+      "dailyRate": 200,
+      "category": "Mobility",
+      "powerType": "Battery",
+      "sanitization": "UV + Battery Load Tested",
+      "weightCapacity": "120 kg",
+      "condition": "Like New",
+      "color": "Graphite Black",
+      "colorHex": "#1e293b",
+      "hubLocation": "Bandra Hub, Mumbai",
+      "warranty": "20 km Range Per Charge",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Electric-wheelchair.jpg?width=900",
+      "description": "Joystick-controlled motorized wheelchair with electromagnetic brakes, anti-tip rear wheels, and detachable lithium battery pack.",
+      "reviews": []
+    },
+    {
+      "id": "5",
+      "title": "BPL Multipara Patient Vital Monitor",
+      "brand": "BPL Medical",
+      "year": 2024,
+      "price": 3500,
+      "dailyRate": 100,
+      "category": "Monitoring",
+      "powerType": "Electric",
+      "sanitization": "Cuff & Probes Sanitized",
+      "weightCapacity": "ECG + SpO2 + NIBP",
+      "condition": "Calibrated 2026",
+      "color": "Clinical Grey",
+      "colorHex": "#64748b",
+      "hubLocation": "South Extension Hub, Delhi",
+      "warranty": "4-Hour Battery Backup",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital_Patient_Monitor_(17239884329).jpg?width=900",
+      "description": "12.1-inch color TFT patient monitor tracking ECG, SpO2, NIBP, respiration, and temperature with configurable bedside alarms.",
+      "reviews": [
+        {
+          "reviewerName": "Priya Menon",
+          "rating": 5,
+          "comment": "Accurate readings matching hospital equipment; gave our family peace of mind."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Omron Compressor Nebulizer Kit",
+      "brand": "Omron Healthcare",
+      "year": 2025,
+      "price": 500,
+      "dailyRate": 20,
+      "category": "Respiratory",
+      "powerType": "Electric",
+      "sanitization": "Brand-New Sealed Mask Kit",
+      "weightCapacity": "Adult & Pediatric Masks",
+      "condition": "Like New",
+      "color": "Pure White",
+      "colorHex": "#f8fafc",
+      "hubLocation": "Adyar Hub, Chennai",
+      "warranty": "Includes Sealed Tubing",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Jet_nebulizer.jpg?width=900",
+      "description": "Compact compressor nebulizer delivering fine 3-micron aerosol mist for asthma, COPD, and post-infection respiratory care. Comes with sealed disposable masks.",
+      "reviews": []
+    },
+    {
+      "id": "7",
+      "title": "Vissco Heavy-Duty Foldable Walker",
+      "brand": "Vissco Rehab",
+      "year": 2024,
+      "price": 600,
+      "dailyRate": 15,
+      "category": "Mobility",
+      "powerType": "Manual",
+      "sanitization": "Alcohol & UV Disinfected",
+      "weightCapacity": "110 kg",
+      "condition": "Excellent",
+      "color": "Silver Chrome",
+      "colorHex": "#cbd5e1",
+      "hubLocation": "Pune Camp Hub, Pune",
+      "warranty": "Height Adjustable",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Walker._frame.jpg?width=900",
+      "description": "One-button folding anodized aluminum walker with optional front glide wheels and non-slip rubber ferrules for safe indoor/outdoor gait training.",
+      "reviews": [
+        {
+          "reviewerName": "Kavita Rao",
+          "rating": 5,
+          "comment": "Sturdy and lightweight. Great community initiative!"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Rossmax Alternating Pressure Air Mattress",
+      "brand": "Rossmax",
+      "year": 2024,
+      "price": 1200,
+      "dailyRate": 40,
+      "category": "Recovery Beds",
+      "powerType": "Electric",
+      "sanitization": "Medical-Grade Wipe & UV",
+      "weightCapacity": "135 kg",
+      "condition": "Like New",
+      "color": "Sky Blue",
+      "colorHex": "#38bdf8",
+      "hubLocation": "Salt Lake Hub, Kolkata",
+      "warranty": "Whisper-Quiet Pump",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Modern_Hospital_Bed_in_Pok_Oi_Hospital.jpg?width=900",
+      "description": "Bubble-cell alternating pressure mattress with low-noise air pump designed to prevent and relieve bedsores for bedridden patients.",
+      "reviews": []
+    },
+    {
+      "id": "9",
+      "title": "ResMed AirSense 10 AutoSet CPAP",
+      "brand": "ResMed",
+      "year": 2024,
+      "price": 4000,
+      "dailyRate": 130,
+      "category": "Respiratory",
+      "powerType": "Electric",
+      "sanitization": "Ozone & Filter Replaced",
+      "weightCapacity": "4–20 cmH2O Auto",
+      "condition": "Clinic Certified",
+      "color": "Matte Black",
+      "colorHex": "#0f172a",
+      "hubLocation": "Jubilee Hills Hub, Hyderabad",
+      "warranty": "HumidAir Included",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/CPAP_machine.jpg?width=900",
+      "description": "Auto-adjusting sleep apnea CPAP machine with integrated heated humidifier, SD card data logging, and sanitized mask headgear.",
+      "reviews": []
+    },
+    {
+      "id": "10",
+      "title": "Dr. Trust Digital Infusion & Syringe Pump",
+      "brand": "Dr. Trust",
+      "year": 2024,
+      "price": 2500,
+      "dailyRate": 80,
+      "category": "Monitoring",
+      "powerType": "Battery",
+      "sanitization": "Calibrated & Sanitized",
+      "weightCapacity": "0.1–1200 ml/hr",
+      "condition": "Clinic Certified",
+      "color": "Pearl White",
+      "colorHex": "#f1f5f9",
+      "hubLocation": "Andheri West Hub, Mumbai",
+      "warranty": "6-Hour Battery Backup",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Infuuspomp.jpg?width=900",
+      "description": "Precision home-care syringe infusion pump with occlusion alarm, bolus mode, and nurse-friendly digital display for palliative or antibiotic home therapy.",
+      "reviews": []
+    }
+  ],
+  "careList": [],
+  "requests": [],
+  "setupSlots": [],
+  "loans": [
+    {
+      "buyerName": "shibu",
+      "userPhone": "9999999995",
+      "buyerEmail": "shibu@GMAIL.COM",
+      "preferredDate": "2026-12-22",
+      "returnDate": "2027-01-14",
+      "loanDays": 23,
+      "pickupMode": "hub",
+      "careFee": 3450,
+      "deliveryFee": 0,
+      "totalPaid": 7950,
+      "paymentMethod": "UPI",
+      "items": [
+        {
+          "id": "2",
+          "carId": "2",
+          "title": "Philips EverFlo 5L Oxygen Concentrator",
+          "quantity": 1,
+          "totalPrice": 4500,
+          "dailyRate": 150
+        }
+      ],
+      "totalAmount": 4500,
+      "bookedAt": "2026-12-18T13:03:24.456Z",
+      "paymentRef": "CL-PAY-004456",
+      "status": "Approved",
+      "id": "WoMM9yGp2AY"
+    }
+  ],
+  "borrowers": [
+    {
+      "id": "UgNtUOIrDfI",
+      "name": "tony",
+      "phone": "9999999995",
+      "password": "1234",
+      "createdAt": "2026-12-18T12:38:21.715Z"
+    },
+    {
+      "id": "3WuDOSx6QYY",
+      "name": "shibu",
+      "phone": "9999999995",
+      "password": "1234",
+      "createdAt": "2026-12-18T13:01:36.064Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
