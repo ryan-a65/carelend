@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "start": "json-server db.json --port $PORT",
+    "start": "json-server db.json --port $PORT --host 0.0.0.0",
     "server": "json-server --watch db.json --port 3000",
     "build": "vite build",
     "lint": "eslint .",
@@ -19,6 +19,7 @@
     "@reduxjs/toolkit": "^2.14.0",
     "axios": "^1.21.0",
     "bootstrap": "^5.3.8",
+    "json-server": "^1.0.0-beta.15",
     "react": "^19.3.1",
     "react-bootstrap": "^2.10.10",
     "react-dom": "^19.3.1",
@@ -36,7 +37,6 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.7",
     "globals": "^17.13.0",
-    "json-server": "^1.0.0-beta.15",
     "vite": "^8.3.5"
   }
 }
